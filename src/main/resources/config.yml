@@ -1,0 +1,81 @@
+# ======================================================
+# DiscStartSMP Configuration
+# ======================================================
+
+messages:
+  # Dimension lock system
+  dimensions-locked-announce: "&cThe Nether is LOCKED for the first day! & The End is LOCKED for 1 Week!"
+  dimensions-blocked-player: "&cYou cannot enter the Nether until the first day ends!"
+  dimensions-unlocked-announce: "&a&lDIMENSIONS UNLOCKED! &7The Nether are now accessible."
+  dimensions-reset: "&eDimensions lock reset."
+
+  # End-of-week unlocks
+  end-week-unlocked: "&5&lTHE END IS NOW OPEN!"
+  nether-first-entry: "&cSomeone entered the Nether for the first time!"
+  end-first-entry: "&5Someone entered the End for the first time!"
+
+  # SMP lifecycle
+  smp-started: "&aSMP has officially started!"
+  smp-reset: "&eSMP reset."
+  smp-reloaded: "&eConfiguration reloaded."
+
+# ======================================================
+# Sounds for dimension lock/unlock + SMP events
+# Namespaced automatically as 'minecraft:<name>' and resolved via Registry API
+# ======================================================
+sounds:
+  dimensions-lock: "entity_enderman_scream"
+  dimensions-unlock: "ui_toast_challenge_complete"
+  smp-start: "entity_player_levelup"
+  smp-border-expand: "entity_ender_dragon_growl"
+
+# ======================================================
+# Discord Webhooks
+# Provide your URLs here (empty = disabled)
+# ======================================================
+discord:
+  enabled: false
+
+  webhooks:
+    default: ""
+    smp-lifecycle: ""
+    border-events: ""
+    portal-alerts: ""
+    player-activity: ""
+    player-advancements: ""
+    pvp-events: ""
+    death-events: ""
+    admin-actions: ""
+
+  # ======================================================
+  # Discord Embed Toggles (per-category)
+  # ======================================================
+  embeds:
+    smp-lifecycle: true
+    border-events: true
+    portal-alerts: true
+    player-activity: false
+    player-advancements: false
+    pvp-events: false
+    death-events: false
+    admin-actions: false
+
+  # ======================================================
+  # Embed Colors (decimal RGB)
+  # ======================================================
+  colors:
+    portal-nether: 16733568       # 0xFF5500
+    portal-end: 11141247          # 0xAA00FF
+    portal-auto: 16721920         # 0xFF2200
+    border: 5025616               # 0x4CA3B0
+    smp-lifecycle: 65280          # 0x00FF00
+    pvp: 16744192                 # 0xFFA500
+    death: 16711680               # 0xFF0000
+    advancements: 3066993         # 0x2ECC71
+    admin: 3447003                # 0x3498DB
+
+  # Portal cooldown per player (seconds)
+  portal-cooldown-seconds: 60
+
+  # If true, send inventory snapshot on death
+  death-inventory-snapshot: false

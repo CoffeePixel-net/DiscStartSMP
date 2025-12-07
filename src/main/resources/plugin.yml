@@ -1,0 +1,54 @@
+name: DiscStartSMP
+version: '2.0'
+main: me.cheese.discstartsmp.DiscStartSMP
+api-version: '1.21'
+prefix: DiscoSMP Swords
+authors: [ outerspacepugyt ]
+description: swords we love swords
+website: coffeepixel.net
+commands:
+  startsmp:
+    description: Starts the SMP countdown + border schedule
+    usage: /startsmp
+    permission: discstartsmp.start
+
+  resetsmp:
+    description: Resets the SMP start timers and border (for testing)
+    usage: /resetsmp
+    permission: discstartsmp.reset
+
+  testsmp:
+    description: Runs a fast test of all border expansions
+    usage: /testsmp
+    permission: discstartsmp.test
+
+  smpreload:
+    description: Reloads the DiscStartSMP config
+    usage: /smpreload
+    permission: discstartsmp.reload
+
+  smpstatus:
+    description: Shows SMP start status, border timers, and dimension lock info
+    usage: /smpstatus
+    permission: discstartsmp.status
+
+permissions:
+  discstartsmp.start:
+    description: Allows use of /startsmp
+    default: op
+
+  discstartsmp.reset:
+    description: Allows use of /resetsmp
+    default: op
+
+  discstartsmp.test:
+    description: Allows use of /testsmp
+    default: op
+
+  discstartsmp.reload:
+    description: Allows use of /smpreload
+    default: op
+
+  discstartsmp.status:
+    description: Allows checking SMP status
+    default: true
